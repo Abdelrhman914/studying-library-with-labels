@@ -388,10 +388,15 @@ body.menu-open .stage{opacity:0; pointer-events:none}
 <style>
 .credit{margin:4px 0 0; font-size:clamp(10px,.95vw,13px); line-height:1.6; letter-spacing:.1em; text-transform:uppercase; color:var(--ink)}
 .credit::before{content:''; display:block; width:40px; height:4px; margin-bottom:8px; background:#D9A441}
-.github-profile{display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; margin-left:7px;
-  color:var(--ink); vertical-align:middle; image-rendering:pixelated}
-.github-profile svg{width:22px; height:22px; display:block}
-.github-profile:hover,.github-profile:focus-visible{color:#D9A441; outline:2px solid #D9A441; outline-offset:3px}
+.github-profile{position:fixed; z-index:20; left:18px; bottom:18px; display:flex; align-items:center; justify-content:center;
+  width:44px; height:44px; color:var(--ink); background:#0A2B27; border:0;
+  box-shadow:0 0 0 3px var(--ink), 5px 5px 0 rgba(0,0,0,.32); image-rendering:pixelated;
+  transition:transform .12s steps(2,end), color .12s steps(2,end), background .12s steps(2,end)}
+.github-profile svg{width:32px; height:32px; display:block}
+.github-profile:hover,.github-profile:focus-visible{color:#0A2B27; background:#D9A441;
+  box-shadow:0 0 0 3px #D9A441, 5px 5px 0 rgba(0,0,0,.32); outline:0;
+  transform:translate(-2px,-2px)}
+.github-profile:active{transform:translate(3px,3px); box-shadow:0 0 0 3px #D9A441, 2px 2px 0 rgba(0,0,0,.32)}
 @media (max-width:900px) and (min-height:521px){.credit{font-size:10px; text-align:center}.credit::before{margin:0 auto 7px}}
 .sm-scroll .credit{font-size:10px; text-align:center; padding:8px 14px 18px}
 .sm-scroll .credit::before{margin:0 auto 8px}
@@ -745,19 +750,28 @@ const SUBJECT_LINKS = {
     var box=document.querySelector(sel); if(!box) return;
     var p=document.createElement('p'); p.className='credit';
     p.appendChild(document.createTextNode('Made by Abdelrhman Walid Ali'));
-    var a=document.createElement('a');
-    a.className='github-profile';
-    a.href='https://github.com/Abdelrhman914';
-    a.target='_blank';
-    a.rel='noopener noreferrer';
-    a.setAttribute('aria-label','Visit Abdelrhman914 on GitHub');
-    a.title='Abdelrhman914 on GitHub';
-    a.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M6 0h4v1h2v1h1v2h2v1h1v6h-1v2h-2v-2H9v3H7v-3H3v2H1v-2H0V5h1V3h2V2h2V1h1zm0 3H5v1H4v1H3v3h1v1h2v1h4V9h2V8h1V6h-1V5h-1V4H9V3z"/><rect x="5" y="6" width="1" height="1" fill="#0D3731"/><rect x="10" y="6" width="1" height="1" fill="#0D3731"/><rect x="7" y="8" width="2" height="1" fill="#0D3731"/></svg>';
-    p.appendChild(a);
     p.appendChild(document.createElement('br'));
     p.appendChild(document.createTextNode('for ECU students'));
     box.appendChild(p);
   });
+})();
+</script>
+<script>
+(function(){
+  var a=document.createElement('a');
+  a.className='github-profile';
+  a.href='https://github.com/Abdelrhman914';
+  a.target='_blank';
+  a.rel='noopener noreferrer';
+  a.setAttribute('aria-label','Visit Abdelrhman914 on GitHub');
+  a.title='Abdelrhman914 on GitHub';
+  a.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">'
+    +'<path fill="currentColor" d="M5 1h1V0h4v1h1v1h2v1h1v2h1v1h1v5h-1v2h-2v-2H8v3H6v-3H3v2H1v-2H0V6h1V5h1V3h1V2h2z"/>'
+    +'<path fill="#0D3731" d="M6 3h4v1h2v1h1v3h-1v1H4V8H3V5h1V4h2zm1 2H6v1h1zm3 0H9v1h1zm-3 3h2v1H7z"/>'
+    +'<rect x="7" y="5" width="2" height="1" fill="currentColor"/>'
+    +'<rect x="7" y="10" width="2" height="1" fill="#0D3731"/>'
+    +'</svg>';
+  document.body.appendChild(a);
 })();
 </script>
 </body>
