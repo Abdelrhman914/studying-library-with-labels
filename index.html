@@ -388,15 +388,15 @@ body.menu-open .stage{opacity:0; pointer-events:none}
 <style>
 .credit{margin:4px 0 0; font-size:clamp(10px,.95vw,13px); line-height:1.6; letter-spacing:.1em; text-transform:uppercase; color:var(--ink)}
 .credit::before{content:''; display:block; width:40px; height:4px; margin-bottom:8px; background:#D9A441}
-.github-profile{position:fixed; z-index:20; left:18px; bottom:18px; display:flex; align-items:center; justify-content:center;
-  width:44px; height:44px; color:var(--ink); background:#0A2B27; border:0;
-  box-shadow:0 0 0 3px var(--ink), 5px 5px 0 rgba(0,0,0,.32); image-rendering:pixelated;
+.github-profile{position:fixed; z-index:20; left:16px; bottom:16px; display:flex; align-items:center; justify-content:center;
+  width:40px; height:40px; color:#ECE8D9; background:#0A2B27; border:0;
+  box-shadow:inset 0 0 0 2px #ECE8D9, 4px 4px 0 rgba(0,0,0,.32); image-rendering:pixelated;
   transition:transform .12s steps(2,end), color .12s steps(2,end), background .12s steps(2,end)}
-.github-profile svg{width:32px; height:32px; display:block}
-.github-profile:hover,.github-profile:focus-visible{color:#0A2B27; background:#D9A441;
-  box-shadow:0 0 0 3px #D9A441, 5px 5px 0 rgba(0,0,0,.32); outline:0;
+.github-profile svg{width:24px; height:24px; display:block; shape-rendering:auto}
+.github-profile:hover,.github-profile:focus-visible{color:#0A2B27; background:#ECE8D9;
+  box-shadow:inset 0 0 0 2px #D9A441, 4px 4px 0 rgba(0,0,0,.32); outline:0;
   transform:translate(-2px,-2px)}
-.github-profile:active{transform:translate(3px,3px); box-shadow:0 0 0 3px #D9A441, 2px 2px 0 rgba(0,0,0,.32)}
+.github-profile:active{transform:translate(3px,3px); box-shadow:inset 0 0 0 2px #D9A441, 2px 2px 0 rgba(0,0,0,.32)}
 @media (max-width:900px) and (min-height:521px){.credit{font-size:10px; text-align:center}.credit::before{margin:0 auto 7px}}
 .sm-scroll .credit{font-size:10px; text-align:center; padding:8px 14px 18px}
 .sm-scroll .credit::before{margin:0 auto 8px}
@@ -765,11 +765,8 @@ const SUBJECT_LINKS = {
   a.rel='noopener noreferrer';
   a.setAttribute('aria-label','Visit Abdelrhman914 on GitHub');
   a.title='Abdelrhman914 on GitHub';
-  a.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">'
-    +'<path fill="currentColor" d="M5 1h1V0h4v1h1v1h2v1h1v2h1v1h1v5h-1v2h-2v-2H8v3H6v-3H3v2H1v-2H0V6h1V5h1V3h1V2h2z"/>'
-    +'<path fill="#0D3731" d="M6 3h4v1h2v1h1v3h-1v1H4V8H3V5h1V4h2zm1 2H6v1h1zm3 0H9v1h1zm-3 3h2v1H7z"/>'
-    +'<rect x="7" y="5" width="2" height="1" fill="currentColor"/>'
-    +'<rect x="7" y="10" width="2" height="1" fill="#0D3731"/>'
+  a.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">'
+    +'<path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.1c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>'
     +'</svg>';
   document.body.appendChild(a);
 })();
